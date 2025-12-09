@@ -1,0 +1,399 @@
+ *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+.header-class{
+    display: flex;
+    justify-content: center;
+    padding: 130px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+
+    button{
+        height: 37px;
+        width: 240px;
+        border: none;
+        border-radius: 20px;
+        background-color: rgba(235, 142, 65, 0.659) ;
+        color:brown ;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        
+    }
+
+    h1{
+        font-size: 55px;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: 800;
+    }
+}
+
+.section-container{
+
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+    .starter-container{
+
+        background-color: white;
+        height: 380px;
+        width: 310px;
+        border-radius: 25px;
+        gap:30px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 30px 30px;
+        position: relative;
+        overflow: visible;
+
+
+
+        .starter-header{
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+
+            i{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 28px;
+                width: 28px;
+                font-size: 14px;
+                border-radius: 4px; 
+                background-color: rgb(76, 3, 144);
+                color: white;
+            }
+
+            h5{
+                font-size: 18px;
+                color: rgb(76, 3, 144);
+                background: white;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+            }
+        }
+
+
+         .price-container{
+
+            display: flex;
+            align-items: center;
+
+            .price{
+
+                font-size: 60px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                
+            }
+
+            .dollar{
+                
+                font-size: 20px;
+                position: relative;
+                vertical-align: top;  
+                top: 15px;        
+
+            }
+        }
+
+        hr{
+            width: 80px;
+            opacity: 0.1;
+        }
+
+        ul{
+            list-style: none;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .bottom-panel{
+
+            position: absolute;
+            bottom: -70px;
+            left: 20px;
+            width: 100%;
+            height: 390px;
+            background: #e5e7eb;
+            border-radius: 0 20px 20px 20px;
+            z-index: -1;
+
+            p{
+                position: absolute;
+                bottom: 20px;
+                left: 20px;
+                color: rgb(76, 3, 144);
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                cursor: pointer;
+            }
+            
+            i{
+                position: absolute;
+                bottom: 22px;
+                left: 150px;
+                cursor: pointer;
+                color: rgb(76, 3, 144);
+
+            }
+        }
+
+
+    }
+
+    .enterprise-container{
+
+        background-color: white;
+        height: 400px;
+        width: 310px;
+        border-radius: 25px;
+        gap:30px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 30px 30px;
+        position: relative;
+        overflow: visible;
+        box-shadow: rgba(225, 25, 25, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+
+
+
+        .enterprise-header{
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+
+            i{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 28px;
+                width: 28px;
+                font-size: 25px; 
+                color: rgb(248, 37, 37);
+            }
+
+            h5{
+                font-size: 18px;
+                color: rgb(248, 37, 37);
+                background: white;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+            }
+        }
+
+
+         .price-container{
+
+            display: flex;
+            align-items: center;
+
+            .price{
+
+                font-size: 60px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                
+            }
+
+            .dollar{
+                
+                font-size: 20px;
+                position: relative;
+                vertical-align: top;  
+                top: 15px;        
+
+            }
+        }
+
+        hr{
+            width: 80px;
+            opacity: 0.1;
+        }
+
+        ul{
+            list-style: none;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .bottom-panel{
+
+            position: absolute;
+            bottom: -70px;
+            left: 20px;
+            width: 100%;
+            height: 390px;
+            background: #e5e7eb;
+            border-radius: 0 20px 20px 20px;
+            z-index: -1;
+            background-color: rgb(248, 37, 37);
+            
+
+            p{
+                position: absolute;
+                bottom: 20px;
+                left: 20px;
+                color: white;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                cursor: pointer;
+               
+            }
+            
+            i{
+                position: absolute;
+                bottom: 22px;
+                left: 150px;
+                cursor: pointer;
+                color: white;
+
+            }
+        }
+
+
+    }
+
+    .premium-container{
+
+        background-color: white;
+        height: 380px;
+        width: 310px;
+        border-radius: 25px;
+        gap:30px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 30px 30px;
+        position: relative;
+        overflow: visible;
+
+
+
+        .starter-header{
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+
+            i{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 28px;
+                width: 28px;
+                font-size: 25px;
+                border-radius: 4px; 
+                color: rgb(6, 168, 111);
+                background-color: white;
+            }
+
+            h5{
+                font-size: 18px;
+                color: rgb(6, 168, 111);
+                background: white;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+            }
+        }
+
+
+         .price-container{
+
+            display: flex;
+            align-items: center;
+
+            .price{
+
+                font-size: 60px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                
+            }
+
+            .dollar{
+                
+                font-size: 20px;
+                position: relative;
+                vertical-align: top;  
+                top: 15px;        
+
+            }
+        }
+
+        hr{
+            width: 80px;
+            opacity: 0.1;
+        }
+
+        ul{
+            list-style: none;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .bottom-panel{
+
+            position: absolute;
+            bottom: -70px;
+            left: 20px;
+            width: 100%;
+            height: 390px;
+            background: #e5e7eb;
+            border-radius: 0 20px 20px 20px;
+            z-index: -1;
+
+            p{
+                position: absolute;
+                bottom: 20px;
+                left: 20px;
+                color: rgb(6, 168, 111);
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                cursor: pointer;
+            }
+            
+            i{
+                position: absolute;
+                bottom: 22px;
+                left: 150px;
+                cursor: pointer;
+                color: rgb(6, 168, 111);
+
+            }
+        }
+
+
+    }
+
+
+
+   
+    
+}
+
+
